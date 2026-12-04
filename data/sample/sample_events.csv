@@ -1,0 +1,26 @@
+event_time,event_type,product_id,category_id,category_code,brand,price,user_id,user_session
+2019-10-01 00:00:00 UTC,view,1001,2053013555631882655,electronics.smartphone,samsung,489.99,101,session-101-1
+2019-10-01 00:01:00 UTC,view,1002,2053013555631882655,electronics.smartphone,apple,979.00,101,session-101-1
+2019-10-01 00:02:00 UTC,cart,1002,2053013555631882655,electronics.smartphone,apple,979.00,101,session-101-1
+2019-10-01 00:03:00 UTC,purchase,1002,2053013555631882655,electronics.smartphone,apple,979.00,101,session-101-1
+2019-10-01 00:04:00 UTC,view,1003,2053013555631882655,electronics.smartphone,xiaomi,199.99,102,session-102-1
+2019-10-01 00:05:00 UTC,cart,1003,2053013555631882655,electronics.smartphone,xiaomi,199.99,102,session-102-1
+2019-10-01 00:06:00 UTC,remove_from_cart,1003,2053013555631882655,electronics.smartphone,xiaomi,199.99,102,session-102-1
+2019-10-01 00:07:00 UTC,view,1001,2053013555631882655,electronics.smartphone,samsung,489.99,102,session-102-1
+2019-10-01 00:08:00 UTC,purchase,1001,2053013555631882655,electronics.smartphone,samsung,489.99,102,session-102-1
+2019-10-01 00:10:00 UTC,view,1004,2053013555631882655,electronics.audio,sony,149.99,103,session-103-1
+2019-10-01 00:11:00 UTC,view,1005,2053013555631882655,electronics.audio,bose,299.99,103,session-103-1
+2019-10-01 00:12:00 UTC,cart,1004,2053013555631882655,electronics.audio,sony,149.99,103,session-103-1
+2019-10-01 00:13:00 UTC,purchase,1004,2053013555631882655,electronics.audio,sony,149.99,103,session-103-1
+2019-10-01 00:14:00 UTC,view,1002,2053013555631882655,electronics.smartphone,apple,979.00,104,session-104-1
+2019-10-01 00:15:00 UTC,view,1001,2053013555631882655,electronics.smartphone,samsung,489.99,104,session-104-1
+2019-10-01 00:16:00 UTC,cart,1001,2053013555631882655,electronics.smartphone,samsung,489.99,104,session-104-1
+2019-10-01 00:17:00 UTC,view,1006,2053013555631882655,electronics.laptop,lenovo,799.00,105,session-105-1
+2019-10-01 00:18:00 UTC,view,1007,2053013555631882655,electronics.laptop,hp,699.00,105,session-105-1
+2019-10-01 00:19:00 UTC,purchase,1006,2053013555631882655,electronics.laptop,lenovo,799.00,105,session-105-1
+2019-10-01 00:20:00 UTC,view,1004,2053013555631882655,electronics.audio,sony,149.99,106,session-106-1
+2019-10-01 00:21:00 UTC,cart,1004,2053013555631882655,electronics.audio,sony,149.99,106,session-106-1
+2019-10-01 00:22:00 UTC,purchase,1004,2053013555631882655,electronics.audio,sony,149.99,106,session-106-1
+2019-10-01 00:23:00 UTC,view,1003,2053013555631882655,electronics.smartphone,xiaomi,199.99,107,session-107-1
+2019-10-01 00:24:00 UTC,view,1002,2053013555631882655,electronics.smartphone,apple,979.00,107,session-107-1
+2019-10-01 00:25:00 UTC,purchase,1003,2053013555631882655,electronics.smartphone,xiaomi,199.99,107,session-107-1

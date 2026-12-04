@@ -1,0 +1,14 @@
+# Normalize line endings at commit time
+* text=auto
+
+# Keep scripts LF so they run inside Linux containers
+*.sh    text eol=lf
+*.cql   text eol=lf
+*.py    text eol=lf
+*.yml   text eol=lf
+*.yaml  text eol=lf
+Dockerfile text eol=lf
+
+# Windows tooling
+*.ps1   text eol=crlf
+*.bat   text eol=crlf

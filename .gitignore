@@ -1,0 +1,32 @@
+# Secrets / local config
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Spark / Derby local artifacts
+spark/derby.log
+spark/metastore_db/
+spark/evaluation_report.json
+
+# Local data (keep placeholders only)
+data/input/*
+!data/input/.gitkeep
+data/output/
+
+# Superset local state
+superset_home/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
