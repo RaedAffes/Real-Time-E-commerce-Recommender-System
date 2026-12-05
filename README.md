@@ -1,6 +1,6 @@
 # Real-Time E-commerce Recommender System
 
-**Système Big Data de recommandation e-commerce en temps réel** — Kafka · Spark Streaming · HDFS · Cassandra · Trino · Superset
+**Système Big Data de recommandation e-commerce en temps réel** — Kafka · Spark Streaming · HDFS · Cassandra · Trino · Superset 
 
 ![Kafka](https://img.shields.io/badge/Apache%20Kafka-3.8-231F20?logo=apachekafka&logoColor=white)
 ![Spark](https://img.shields.io/badge/Apache%20Spark-3.5-E25A1C?logo=apachespark&logoColor=white)
