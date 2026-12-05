@@ -12,7 +12,7 @@
 Pipeline Big Data temps réel de recommandation e-commerce : **Kafka → Spark Streaming → HDFS/Cassandra**, recommandations **Top-N** par **ALS implicite (Spark MLlib)** avec fallback popularité (cold-start), et dashboards **Apache Superset** via **Trino**. Le tout s'exécute localement avec Docker Compose (Windows 11 + Docker Desktop / WSL2).
 
 ## Objectifs
-
+   
 - **Objectif A** — Recommandations personnalisées Top-N par utilisateur via **Spark MLlib ALS implicite**.
 - **Objectif B** — Dashboard **Apache Superset** unique (via **Trino**) pour analytics et recommandations.
 
