@@ -3,7 +3,7 @@
 **Système Big Data de recommandation e-commerce en temps réel** — Kafka · Spark Streaming · HDFS · Cassandra · Trino · Superset 
 
 ![Kafka](https://img.shields.io/badge/Apache%20Kafka-3.8-231F20?logo=apachekafka&logoColor=white) 
-![Spark](https://img.shields.io/badge/Apache%20Spark-3.5-E25A1C?logo=apachespark&logoColor=white)
+![Spark](https://img.shields.io/badge/Apache%20Spark-3.5-E25A1C?logo=apachespark&logoColor=white) 
 ![Cassandra](https://img.shields.io/badge/Apache%20Cassandra-4.1-1287B1?logo=apachecassandra&logoColor=white) 
 ![Trino](https://img.shields.io/badge/Trino-451-DD00A1?logo=trino&logoColor=white)
 ![Superset](https://img.shields.io/badge/Apache%20Superset-3.x-20A7C9?logo=apachesuperset&logoColor=white)
