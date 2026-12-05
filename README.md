@@ -7,7 +7,7 @@
 ![Cassandra](https://img.shields.io/badge/Apache%20Cassandra-4.1-1287B1?logo=apachecassandra&logoColor=white) 
 ![Trino](https://img.shields.io/badge/Trino-451-DD00A1?logo=trino&logoColor=white)   
 ![Superset](https://img.shields.io/badge/Apache%20Superset-3.x-20A7C9?logo=apachesuperset&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker%20Compose-ready-2496ED?logo=docker&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker%20Compose-ready-2496ED?logo=docker&logoColor=white) 
  
 Pipeline Big Data temps réel de recommandation e-commerce : **Kafka → Spark Streaming → HDFS/Cassandra**, recommandations **Top-N** par **ALS implicite (Spark MLlib)** avec fallback popularité (cold-start), et dashboards **Apache Superset** via **Trino**. Le tout s'exécute localement avec Docker Compose (Windows 11 + Docker Desktop / WSL2).
 
